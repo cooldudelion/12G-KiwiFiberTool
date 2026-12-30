@@ -1,7 +1,7 @@
 # 12G-KiwiFiberTool
 ESP32 Blackmagic Fibre/SFP Module Power Meter &amp; Diagnostic Tool
 
-![](/images/image8.jgp)
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image11.jpg)
 
 
 12G KiwiFiberTool
