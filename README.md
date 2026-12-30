@@ -161,7 +161,7 @@ $550-ish
 
 
 Credits 
-Big credit to my co worker Ash who came up with the original idea/concept for this device based on another project as well as the 3D printed case design, UI design assistance, the choice of the ESP32-C6 Touch and making the demo video for it.
+Big credit to my co worker https://github.com/povnz who came up with the original idea/concept for this device based on another project as well as the 3D printed case design, UI design assistance, the choice of the ESP32-C6 Touch and making the demo video for it.
 
 Big thanks to, russhughes, for the display driver I used to program this. 
 
