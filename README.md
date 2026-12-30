@@ -1,10 +1,11 @@
 # 12G-KiwiFiberTool
 ESP32 Blackmagic Fibre/SFP Module Power Meter &amp; Diagnostic Tool
 
-![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image8.jpg)
-
 12G KiwiFiberTool
 ESP32 Blackmagic Fibre/SFP Module Power Meter & Diagnostic Tool
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image8.jpg)
+
 
 Demo Video: To be added
 
@@ -17,18 +18,26 @@ ESP32-C6-Touch-LCD-1.47
 Circuit Board Trace Wire or similar
 MicroSD Formatted as FAT32
 Small Flat Magnets
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image13.jpg)
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image1.jpg)
+
 Soldering/Build:
 Blackmagic handily exposes the I2C bus SDA and SCL pins on the board via these 2 resistors next to the SFP cage. Solder 4 wires as seen in the photos to the correct pins labeled on the ESP32-C6 using small trace wire, ensure you have enough length to reach the ESP32. I recommend taking the entire board out of the metal case to allow easier access to the 2 centre resistors (referred to as SDA and SCL in the photo below, the SFP cage has been taken off in this photo but would be at the top half of the photo), keep in mind the wires MUST be soldered to the side of the resistor closer to the SFP cage, the other side will not work. 
 
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image7.jpg)
+
 Once this is complete I recommend adding hot glue to each solder point to help add strength as it’s easy to rip them off when removing the top. Once all is soldered I recommend flashing and booting the ESP32 to and ensuring it can read an SFP in case SDA & SCL have been swapped. Note that the trace wire seen in these photos has an enamel coating, something slightly thicker with real insulation would be recommended. 
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image6.jpg)
 
 Now is also a good time to put your SD card (formatted as FAT32) in the TF card slot on the ESP32, however the ESP32 will run fine without an SD card it just wont remember the graph data on reboot.  
 
 
 Can also put in the flat magnets into the 3D printed case to be able to clip to portable test monitors 
 
-
-
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image9.jpg)
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image10.jpg)
 
 
 Notes about powering the device
@@ -65,12 +74,7 @@ At the time of writing I believe this EEPROM data is present on all SFPs but wil
 
 Please keep in mind, some cheaper SFPs don't support DDM meaning you will only get a readout of the EEPROM data. This includes the stock Blackmagic Design 3G BD SFP Optical Module that comes with the bmd fibre converter. I repeat, the Blackmagic 3G SFP does NOT support DDM, therefore you will not get a laser rx level from it and must purchase another 3G SFP however, the device will happily read any SFP that supports DDM but the video encode and decode may be unreliable if it’s not a pathological rated SFP.
 
-
-
-
-
-
-
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image12.jpg)
 
 Main Screen
 This is the default screen the device will boot up in when it has a SFP with valid DDM data. You can tap the touch screen to go between pages. 
@@ -93,25 +97,37 @@ EEPROM/Static Values:
 1310NM: This value will be filled with the SFPs reported transmit wavelength measured in nano  meters 
 10KM: This value will be filled with the SFPs reported reach spec measured in meters for multi mode or kilometers for single mode SFPs.
 FS: This value will be filled with the SFPs reported vendor/manufacturer.
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image3.jpg)
+
 Graph Screen
 This is the real time graph screen, it displays the RX level over the last 5 minutes, its 300 pixels wide so each x axis pixel represents 1 second, It ranges from 0 DBM to -30 DBM and will colour the graph based on the SFP that is plugged in (RX alarm and warning ranges can be seen on the Alarms and Warning Thresholds screen). The RX value is recorded every second regardless if the device is on this screen. If any value over 0db will be capped on the graph to the top but will show colour info of the value. The last 5 minutes of RX graph data is stored on the SD card every 10 seconds. This data can be reset/erased by pressing and holding the screen. 
 
 Every time this screen is loaded it will read from the SD card the last 5 minutes of data. If no SD card is detected when the device boots it will only draw the recorded values from RAM/starting from when the device has been turned on.
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image2.jpg)
+
 Additional EEPROM Data
 This screen displays additional information about the reported EEPROM data values from the SFP. The following values are, Part Number, Serial Number, Manufacturer Revision and a list of transceiver compliance codes reported by the SFP in small font, A list of these can be found in the SFF-8472 document at www.snia.org/technology-communities/sff/specifications. 
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image5.jpg)
 
 Alarms and Warning Thresholds 
 This screen displays additional information about the reported DDM metrics alarm and warning thresholds for each metrics, aka if the RX value goes above -2 the alarm flag for RX is set to on or -3 for the warning flag. So therefore this SFP reports an ok range is anything in -3 to -21 same for all the other metrics. Keep in mind this is what the SFP plugged into the device reports, correct ranges will vary based on what the SFP is designed for.
 
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image11.jpg)
+
 SFP Read Error
 This is the SFP Error Screen, If no SFP is plugged in/If no DDM or EEPROM is detected on the I2C bus it will display this screen. Note the ESP32 MCU temp at the top, flashing “Error Reading SFP” text and credits, build version and date at the bottom.
+
+![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image4.jpg)
 
 DDM Not Supported
 Some SFPs may only have EEPROM data and not support DDM, if this is detected the device will display this screen. These are the most relevant EEPROM data values except the manufacturer revision due to limited screen space. Note that on this SFP (an SFP copper transceiver module) the reported wavelength is 65535 NM and distance is 1000M, obviously not real values.
 
 
 
-Parts List
+Parts List (NZD)
 
 
 
@@ -216,12 +232,8 @@ Total exGST
 
 
 
-Credits and Support
-Bug reporting & Feature Ideas
-Please let me know of any bugs and or feature ideas at liam.jf@icloud.com. 
-If there is enough interest I’ll post the source code. 
 Credits 
-Big credit to Ash McKensie who came up with the original idea/concept for this device based on another project as well as the 3D printed case design, UI design assistance, the choice of the ESP32-C6 Touch and making the demo video for it.
+Big credit to my co worker Ash who came up with the original idea/concept for this device based on another project as well as the 3D printed case design, UI design assistance, the choice of the ESP32-C6 Touch and making the demo video for it.
 
 Big thanks to, russhughes, for the display driver I used to program this. 
 
