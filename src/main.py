@@ -11,7 +11,7 @@ import esp32
 
 
 #hello github code nerds, I deeply apologise for how messy this is, its my first actual project, i need to learn classes ik but thanks for taking a look at this anyway 
-
+#all libarys needed for this are included in the .bin firmware (including the C driver for the display from the st7789)
 
 #V1.1 Updates, 
 #Updated name to Laser Kiwi, 
