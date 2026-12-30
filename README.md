@@ -140,95 +140,23 @@ Parts List (NZD)
 
 
 
-QT | Hrs
-Unit (excl gst)
-Sub Total
-Link
-BMD Mini Converter Optical Fibre 12G SDI
-1
-268.7
-268.7
+BMD 12g Fibre Converter
 https://www.rubbermonkey.co.nz/Blackmagic-Design-Mini-Converter-Optical-Fibre-12G-SDI?gad_source=1&gad_campaignid=17335841265&gbraid=0AAAAADzwWnv4V3QL607qeDgzLhWp5h1cb&gclid=CjwKCAjw-rTUBhAiEiwADv8gBOG8DhPzsde78jpFSnxXJpsrDRWnB_pcb9kasqmq4hLsA667YoBdehoCs-gQAvD_BwE
 ESP32-C6-Touch-LCD-1.47
-1
-37.85
-37.85
 https://www.aliexpress.com/item/1005008207509770.html?spm=a2g0o.order_list.order_list_main.22.6e801802y0Z3nG
 Netac P500 microSDHC - 16GB
-1
-14.13
-14.13
 https://www.pbtech.co.nz/product/MEMNTA30719/Netac-P500-microSDHC-Memory-Card---16GB-Includes-A
-SDI-CWDM-SFP3G-10 (SM SFP)
-1
-155
-155
+SDI-CWDM-SFP3G-10 (SM SFP) (Not required, works with any SFP with DDM support)
 https://www.fs.com/au/products/64584.html?now_cid=2757
-MM SFP Optional
-1
-
-
-0
-
-
 Power Cable 7CM USB C
-1
-7.06
-7.06
 https://www.aliexpress.com/item/1005012564965155.html?spm=a2g0o.order_list.order_list_main.11.66941802S0VhSE
-PowerBank
-1
-45
-45
 https://www.pbtech.co.nz/product/BAPRRS47051/RockRose-Phenomenon-5000mAh-20W-1-Output-Ultra-Sli
 3D Printing (Cover & Case)
-1
-10
-10
-
-
 Everhang 15 x 15mm Rare Earth Square
-1
-12.57
-12.57
 https://www.bunnings.co.nz/everhang-15-x-15mm-rare-earth-square-adhesive-magnet-10-pack_p0519733
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Total exGST
-550.31
-
-
-
-
-
-
-
-
-
-
-
+Total exGST NZD
+$550-ish
 
 
 
