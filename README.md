@@ -7,7 +7,7 @@ ESP32 Blackmagic Fibre/SFP Module Power Meter & Diagnostic Tool
 ![](https://github.com/cooldudelion/12G-KiwiFiberTool/blob/main/images/image8.jpg)
 
 
-Demo Video: To be added
+Demo Video: https://www.youtube.com/watch?v=e0rqpAG4EUk
 
 Build Instructions  
 Devices Used/Parts:
@@ -129,17 +129,6 @@ Some SFPs may only have EEPROM data and not support DDM, if this is detected the
 
 Parts List (NZD)
 
-
-
-
-
-
-
-
-
-
-
-
 BMD 12g Fibre Converter
 https://www.rubbermonkey.co.nz/Blackmagic-Design-Mini-Converter-Optical-Fibre-12G-SDI?gad_source=1&gad_campaignid=17335841265&gbraid=0AAAAADzwWnv4V3QL607qeDgzLhWp5h1cb&gclid=CjwKCAjw-rTUBhAiEiwADv8gBOG8DhPzsde78jpFSnxXJpsrDRWnB_pcb9kasqmq4hLsA667YoBdehoCs-gQAvD_BwE
 ESP32-C6-Touch-LCD-1.47
@@ -159,18 +148,19 @@ Total exGST NZD
 $550-ish
 
 
-
 Credits 
 Big credit to my co worker https://github.com/povnz who came up with the original idea/concept for this device based on another project as well as the 3D printed case design, UI design assistance, the choice of the ESP32-C6 Touch and making the demo video for it.
 
 Big thanks to, russhughes, for the display driver I used to program this. 
 
-Thanks so much to, oakkar7, for the hackaday article which gave Ash the original idea and also assisted us in setting up the prototype/proving the idea. https://hackaday.io/project/21599/logs?sort=oldest 
+Thanks so much to, oakkar7, for the hackaday article which gave my coworker the original idea.
+https://hackaday.io/project/21599/logs?sort=oldest 
 
 Thanks for reading through the manual and using this device, it has been a very enjoyable winter project and I have learnt a lot. I hope this device helps you troubleshoot all your problems away.
 
 Maybe one day I'll make a V2 with support to read and flash the EEPROM of SFP modules similar to the SFP Wizard but storing multiple profiles and once and connecting to your phone/laptop to load/download them over wifi.
 
+Ive also got some batterys on the way thatll hopfully fit perfectly into the device to remove the need for an external battey bank
 
 
 
